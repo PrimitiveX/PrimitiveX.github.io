@@ -35,7 +35,7 @@
     },
     {
       "type": "body",
-      "text": "As described in the paper’s Fig. 1 analysis, landmark-only guidance is sparse and often ambiguous in repetitive street canyons, while signmarks (shop signs, road signs, public guidance boards) are denser, semantically explicit, and easier to verify online. The paper reports that scenes contain more usable signmark references on average, which directly improves instruction grounding and reduces decision drift over long trajectories.",
+      "text": "Landmark-only guidance is sparse and often ambiguous in repetitive street canyons, while signmarks (shop signs, road signs, public guidance boards) are denser, semantically explicit, and easier to verify online. The paper reports that scenes contain more usable signmark references on average, which directly improves instruction grounding and reduces decision drift over long trajectories.",
       "zhText": "仅依赖 landmark（地标）在重复街区中容易出现稀疏和歧义，而 signmark（招牌、路牌、公共指示牌等）在城市中更密集、语义更明确、在线可验证性更强。论文统计显示场景中可用 signmark 的平均参考数量更高，因此能更好支撑指令落地，降低长程导航中的累计决策漂移。",
       "layout": "single"
     },
@@ -47,7 +47,7 @@
     },
     {
       "type": "body",
-      "text": "According to Fig. 5 in the paper, the CityFly agent contains three key modules. (i) Colloquial instruction rewriting: converts free-form user language into structured signmark-action stages with explicit trigger/termination conditions. (ii) Multi-frame visual fusion: fuses recent RGB observations for stable signmark perception under viewpoint and occlusion changes. (iii) Fine-grained sub-trajectory modeling: tracks stage index over sub-goals and advances when the target signmark becomes visible, forming a closed loop of “stage signmark → stage action → signmark-triggered transition”.",
+      "text": "The CityFly agent contains three key modules. (i) Colloquial instruction rewriting: converts free-form user language into structured signmark-action stages with explicit trigger/termination conditions. (ii) Multi-frame visual fusion: fuses recent RGB observations for stable signmark perception under viewpoint and occlusion changes. (iii) Fine-grained sub-trajectory modeling: tracks stage index over sub-goals and advances when the target signmark becomes visible, forming a closed loop of “stage signmark → stage action → signmark-triggered transition”.",
       "zhText": "CityFly 智能体由三部分组成：① 口语化指令重写模块：将自然语言改写为带触发/终止条件的结构化 signmark-动作阶段；② 多帧视觉融合模块：融合最近连续 RGB 观测，在视角变化和遮挡条件下保持稳定识别；③ 细粒度子轨迹建模模块：在多个子目标之间维护阶段索引，当目标 signmark 可见时触发阶段切换，形成“阶段标志物 → 阶段动作 → 标志物触发切换”的闭环决策。",
       "layout": "single"
     },
