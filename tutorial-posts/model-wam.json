@@ -1,0 +1,63 @@
+{
+  "slug": "world-action-model-wam",
+  "track": "model",
+  "title": "World Action Model (WAM)",
+  "zhTitle": "世界动作模型（WAM）",
+  "isoDate": "2026-07-12",
+  "dateLabel": "Jul 12, 2026",
+  "zhDateLabel": "2026年7月12日",
+  "summary": "",
+  "zhSummary": "",
+  "roadmap": [
+    {
+      "dateLabel": "2026-08",
+      "modelLabel": "Zero-WAM (ICL)",
+      "modelUrl": "https://arxiv.org/pdf/2608.26103"
+    },
+    {
+      "dateLabel": "2026-08",
+      "modelLabel": "Dyna-2",
+      "modelUrl": "https://www.dyna.co/dyna-2"
+    },
+    {
+      "dateLabel": "2026-02",
+      "modelLabel": "DreamDojo",
+      "modelUrl": "https://arxiv.org/pdf/2602.06949"
+    },
+    {
+      "dateLabel": "2026-03",
+      "modelLabel": "Fast-WAM",
+      "modelUrl": "https://arxiv.org/pdf/2603.16666"
+    },
+    {
+      "dateLabel": "2026-01",
+      "modelLabel": "LingBot-VA",
+      "modelUrl": "https://arxiv.org/pdf/2601.21998"
+    },
+    {
+      "dateLabel": "2026-07",
+      "modelLabel": "ABot-M0.5",
+      "modelUrl": "https://arxiv.org/pdf/2607.00678"
+    },
+    {
+      "dateLabel": "2026-07",
+      "modelLabel": "LingBot-VA 2.0",
+      "modelUrl": "https://arxiv.org/pdf/2607.08639"
+    },
+    {
+      "dateLabel": "2026-07",
+      "modelLabel": "Hy-Embodied-RxBrain-1.0",
+      "modelUrl": "https://github.com/Tencent-Hunyuan/Hy-Embodied-RxBrain-1.0/blob/main/assets/RxBrain_v0.pdf"
+    },
+    {
+      "dateLabel": "2026-08",
+      "modelLabel": "Lila-WAM",
+      "modelUrl": "https://arxiv.org/pdf/2608.03701"
+    },
+    {
+      "dateLabel": "2026-11",
+      "modelLabel": "GR00T 2",
+      "modelUrl": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "collection": "research",
+  "posts": [
+    { "slug": "CityFly", "path": "research-posts/CityFly.json" },
+    { "slug": "power-umi", "path": "research-posts/power-umi.json" },
+    { "slug": "HD2Robot", "path": "research-posts/HD2Robot.json" }
+  ]
+}

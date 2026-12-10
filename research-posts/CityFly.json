@@ -1,0 +1,64 @@
+{
+  "slug": "CityFly",
+  "highlighted": false,
+  "title": "CityFly: Signmark-guided autonomous UAV navigation with vision language model",
+  "zhTitle": "CityFly：基于视觉语言模型的 Signmark 引导无人机自主导航",
+  "isoDate": "2026-08-19",
+  "dateLabel": "Aug 19, 2026",
+  "zhDateLabel": "2026年8月19日",
+  "paperLabel": "CityFly",
+  "zhPaperLabel": "CityFly",
+  "paperUrl": "https://omtcyang.github.io/pdf/2027%20CityFly.pdf",
+  "summary": "CityFly proposes SPS (Signmark Positioning System), enabling UAVs to use urban signmarks for robust long-range and terminal point-to-point navigation in GPS-challenged city delivery scenarios.",
+  "zhSummary": "CityFly 提出 SPS（Signmark Positioning System，标志牌定位系统），让无人机在城市配送中通过视觉标志物实现从长程到末端的稳健点对点导航，即使在 GPS 受限环境下也能稳定送达。",
+  "content": [
+    {
+      "type": "body",
+      "text": "In low-altitude urban-economy delivery, UAV navigation consists of two coupled stages. (1) Long-range coarse navigation: fly from the origin to the target district over long distances with stable, continuous localization. (2) Terminal precision navigation: in the final tens of meters, deliver to the exact storefront entrance, window, or even room-level destination. ",
+      "zhText": "在城市低空经济场景下，无人机送货主要包含两段导航：第一段是长程粗导航——从起点飞到目标街区，距离远，需要稳定连续的定位；第二段是末端精导航——最后几十米，要把货精准送到某个门店门口、某个窗口、甚至楼里的某个房间。"
+    },
+    {
+      "type": "body",
+      "text": "Origins and destinations can be highly diverse (warehouse-to-store, store-to-store, campus dorm pickup and return logistics), but the navigation challenge is shared: in dense urban canyons, high-rise occlusion and multipath reflection cause GPS drift or failure, which sharply increases long-range failure rates. Even when GPS is available, meter-level civilian accuracy is insufficient for precise terminal delivery. ",
+      "zhText": "这意味着起点和终点可以很多样：仓库到门店、一个门店到另一个门店、大学宿舍学生叫无人机上门取件寄快递……场景不同，但导航问题是同一个：城市里高楼遮挡、信号反射，GPS 容易漂移甚至失效，长程导航失败率明显上升。就算 GPS 没失效，民用精度也通常只有米级，难以满足末端精准投递。"
+    },
+    {
+      "type": "body",
+      "text": "To solve this, we propose SPS (Signmark Positioning System). GPS relies on satellites; SPS relies on signmarks. SPS teaches UAVs to \"read signs\"—shop signs, road signs, and billboards—as localization anchors, infer their position, and complete point-to-point navigation. The system does not rely on satellites, handheld controllers, or prebuilt maps. Even in GPS-denied environments, UAVs can still find routes and deliver reliably. Urban logistics and emergency services must run stably in cities, and cities are exactly where GPS is least reliable but SPS is most valuable. SPS is built for the low-altitude economy.",
+      "zhText": "为此，我们提出一种新方案——SPS（Signmark Positioning System，标志牌定位系统）。GPS 靠卫星，SPS 靠标志牌。可以简单理解为：SPS 让无人机学会“认牌子”，把街边商店招牌、广告牌、路牌等城市里随处可见的视觉标志物，变成无人机的定位路标。无人机通过识别这些牌子，反推自身位置并完成点对点导航。不依赖卫星，不依赖手柄，不依赖预设地图。哪怕在 GPS 失效的拒止环境里，无人机照样能找到路、送到家。低空经济中的快递、急救等场景必须在城市里稳定运行；而城市既是 GPS 最不靠谱的地方，也是 SPS 最能发挥价值的场景。SPS 为低空经济而生。"
+    },
+    {
+      "type": "figure",
+      "url": "research-posts/CityFly/abstract.png",
+      "caption": "Comparison between landmarks and signmarks. Signmarks provide denser and more distinctive guidance than landmarks, with a higher average number of references in urban scenes.",
+      "layout": "single"
+    },
+    {
+      "type": "body",
+      "text": "As described in the paper’s Fig. 1 analysis, landmark-only guidance is sparse and often ambiguous in repetitive street canyons, while signmarks (shop signs, road signs, public guidance boards) are denser, semantically explicit, and easier to verify online. The paper reports that scenes contain more usable signmark references on average, which directly improves instruction grounding and reduces decision drift over long trajectories.",
+      "zhText": "仅依赖 landmark（地标）在重复街区中容易出现稀疏和歧义，而 signmark（招牌、路牌、公共指示牌等）在城市中更密集、语义更明确、在线可验证性更强。论文统计显示场景中可用 signmark 的平均参考数量更高，因此能更好支撑指令落地，降低长程导航中的累计决策漂移。",
+      "layout": "single"
+    },
+    {
+      "type": "figure",
+      "url": "research-posts/CityFly/model.png",
+      "caption": "Signmark-guided agent model: colloquial instruction rewriting, multi-frame visual fusion, and fine-grained signmark sub-trajectory modeling.",
+      "layout": "single"
+    },
+    {
+      "type": "body",
+      "text": "According to Fig. 5 in the paper, the CityFly agent contains three key modules. (i) Colloquial instruction rewriting: converts free-form user language into structured signmark-action stages with explicit trigger/termination conditions. (ii) Multi-frame visual fusion: fuses recent RGB observations for stable signmark perception under viewpoint and occlusion changes. (iii) Fine-grained sub-trajectory modeling: tracks stage index over sub-goals and advances when the target signmark becomes visible, forming a closed loop of “stage signmark → stage action → signmark-triggered transition”.",
+      "zhText": "CityFly 智能体由三部分组成：① 口语化指令重写模块：将自然语言改写为带触发/终止条件的结构化 signmark-动作阶段；② 多帧视觉融合模块：融合最近连续 RGB 观测，在视角变化和遮挡条件下保持稳定识别；③ 细粒度子轨迹建模模块：在多个子目标之间维护阶段索引，当目标 signmark 可见时触发阶段切换，形成“阶段标志物 → 阶段动作 → 标志物触发切换”的闭环决策。",
+      "layout": "single"
+    },
+    {
+      "type": "video",
+      "url": "research-posts/CityFly/demo.mp4",
+      "title": "CityFly",
+      "caption": "Autonomous UAV delivery with SPS signmark-guided localization, covering long-range district routing and terminal precision approach.",
+      "preload": "auto",
+      "seekMode": "blob",
+      "layout": "single"
+    }
+  ]
+}

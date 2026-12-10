@@ -1,0 +1,47 @@
+{
+  "slug": "HD2Robot",
+  "highlighted": true,
+  "title": "HD2Robot: Teleoperation-Free Robot Policy Learning from Workstation RGB-D Human Demonstrations",
+  "zhTitle": "HD2Robot：基于工位 RGB-D 人类示教的无遥操作机器人策略学习",
+  "isoDate": "2026-12-08",
+  "dateLabel": "Dec 08, 2026",
+  "zhDateLabel": "2026年12月08日",
+  "paperLabel": "HD2Robot",
+  "zhPaperLabel": "HD2Robot",
+  "paperUrl": "https://omtcyang.github.io/",
+  "summary": "HD2Robot proposes a practical data engine that converts passive workstation RGB-D human demonstrations into robot-executable observation-action pairs for bimanual policy adaptation.",
+  "zhSummary": "HD2Robot 提出了一套实用的数据引擎，将被动采集的工位 RGB-D 人类示教转换为机器人可执行的观测-动作对，用于双臂策略适配。",
+  "content": [
+    {
+      "type": "figure",
+      "url": "research-posts/HD2Robot/main_01.png",
+      "caption": "Overview of the HD2Robot pipeline: passive eye-level workstation capture, depth-aware action extraction and alignment, robotized rendering, and real dual-arm deployment.",
+      "layout": "single"
+    },
+    {
+      "type": "body",
+      "text": "Robot policy learning in industrial workstations is often constrained by the cost and complexity of collecting robot-side demonstrations. HD2Robot addresses this bottleneck by directly leveraging human manipulation data that already occurs in routine operations. A fixed RGB-D camera is mounted near the worker’s eye level to passively record demonstrations without teleoperation devices or wearable sensors. The core system then reconstructs metric bimanual trajectories, refines depth, maps both hands into target robot base frames via calibrated transformations, removes human embodiment, and renders depth-consistent target-robot observations synchronized with executable actions. This design turns passive human videos into physically grounded supervision that can be used for supervised fine-tuning of vision-language-action policies.",
+      "zhText": "工业工位中的机器人策略学习，常常受限于机器人侧示教采集的成本与复杂度。HD2Robot 通过直接利用日常作业中自然产生的人类操作数据来缓解这一瓶颈。系统在工人视线高度附近部署固定 RGB-D 相机，被动采集示教过程，无需遥操作设备或可穿戴装置。随后，系统重建具尺度信息的双手轨迹、优化深度、通过标定变换将双手动作映射到目标机器人基坐标系，并移除人体外观后渲染出与动作同步的深度一致机器人观测。该流程将被动人类视频转化为具有物理一致性的监督信号，可直接用于视觉-语言-动作策略的监督微调。"
+    },
+    {
+      "type": "figure",
+      "url": "research-posts/HD2Robot/main_02.png",
+      "caption": "Detailed data-engine stages: depth refinement, hand/arm segmentation, 3D trajectory recovery, observation robotization, and synchronized observation-action packaging.",
+      "layout": "single"
+    },
+    {
+      "type": "body",
+      "text": "The experimental results in the paper show two key takeaways. First, HD2Robot-only training already yields non-trivial real-world task success (70.0%, 40.0%, and 30.0% on three bimanual tasks), indicating that passive human demonstrations can be transformed into actionable robot data. Second, HD2Robot acts as a strong complement to teleoperation data: when combined with roughly half teleoperated episodes at equal scale, the success rates improve to 96.7%, 86.7%, and 83.3%, outperforming teleoperation-only training (86.7%, 70.0%, 50.0%). This suggests a practical path toward reducing expensive robot data collection while preserving deployment performance.",
+      "zhText": "论文实验给出两个关键结论。第一，仅使用 HD2Robot 数据进行训练，已能在真实任务上获得可观成功率（3个双臂任务分别为 70.0%、40.0%、30.0%），说明被动人类示教可以被有效转换为可执行机器人数据。第二，HD2Robot 与遥操作数据具有明显互补性：在与约一半规模遥操作数据等量混合后，成功率提升至 96.7%、86.7%、83.3%，显著优于仅遥操作训练（86.7%、70.0%、50.0%）。这表明在保持部署效果的同时，可以有效降低高成本机器人示教采集需求。"
+    },
+    {
+      "type": "video",
+      "url": "research-posts/HD2Robot/1080.mp4",
+      "title": "Real Robot Demo (1080p)",
+      "caption": "Closed-loop bimanual execution using policy adaptation with HD2Robot-generated data on a physical humanoid workstation setup.",
+      "preload": "auto",
+      "seekMode": "blob",
+      "layout": "single"
+    }
+  ]
+}

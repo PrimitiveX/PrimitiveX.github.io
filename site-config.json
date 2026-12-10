@@ -1,0 +1,94 @@
+{
+  "dataVersion": "20260510",
+  "assets": {
+    "homeVideoUrl": "home-posts/video/home.mp4"
+  },
+  "collections": {
+    "research": {
+      "list": "research-list.json",
+      "title": "Research"
+    },
+    "tutorial": {
+      "list": "tutorial-list.json",
+      "title": "Tutorial"
+    }
+  },
+  "uiText": {
+    "en": {
+      "nav": {
+        "home": "Home",
+        "research": "Research",
+        "tutorial": "Tutorial",
+        "join-us": "Join Us"
+      },
+      "logoHtml": "PrimitiveX",
+      "intro": "We define the technology path based on business value and on-site constraints.",
+      "introRepoHtml": "Welcome to visit our <a class=\"contact-link\" href=\"https://github.com/PrimitiveX?tab=repositories\" target=\"_blank\" rel=\"noopener noreferrer\">CODE HOMEPAGE</a>.",
+      "footer": "PrimitiveX",
+      "langToggle": "简体中文",
+      "tabTitles": {
+        "home": "Home",
+        "scenario": "Scenario",
+        "research": "Research",
+        "tutorial": "Tutorial",
+        "join-us": "Join Us"
+      },
+      "labels": {
+        "date": "Date:",
+        "email": "Email:",
+        "paper": "Paper:",
+        "resource": "Resource:"
+      },
+      "tutorialTracks": {
+        "model": "Model",
+        "data": "Data",
+        "competition": "Competition"
+      },
+      "emptyHint": "No {title} entries found",
+      "emptyHelp": "Add JSON files under {path} and reload.",
+      "joinUs": {
+        "contactTemplate": "Contact me ({researchHead}) if you want to join our team or have any other questions.",
+        "researchHeadLabel": "Research Head Dr. Chuang YANG",
+        "researchHeadEmail": "omtcyang@gmail.com"
+      }
+    },
+    "zh": {
+      "nav": {
+        "home": "主页",
+        "research": "研究",
+        "tutorial": "教程",
+        "join-us": "加入我们"
+      },
+      "logoHtml": "PrimitiveX",
+      "intro": "我们从业务价值和现场约束出发定义技术路径。",
+      "introRepoHtml": "欢迎访问我们的<a class=\"contact-link\" href=\"https://github.com/PrimitiveX?tab=repositories\" target=\"_blank\" rel=\"noopener noreferrer\">代码主页</a>。",
+      "footer": "PrimitiveX",
+      "langToggle": "English",
+      "tabTitles": {
+        "home": "主页",
+        "scenario": "场景",
+        "research": "研究",
+        "tutorial": "教程",
+        "join-us": "加入我们"
+      },
+      "labels": {
+        "date": "日期:",
+        "email": "邮箱:",
+        "paper": "论文:",
+        "resource": "资源:"
+      },
+      "tutorialTracks": {
+        "model": "模型",
+        "data": "数据",
+        "competition": "竞赛"
+      },
+      "emptyHint": "未找到 {title} 条目",
+      "emptyHelp": "请在 {path} 下添加 JSON 文件后刷新。",
+      "joinUs": {
+        "contactTemplate": "如果你想加入我们团队或有任何其他问题，请联系（{researchHead}）。",
+        "researchHeadLabel": "研究负责人 Dr. Chuang YANG",
+        "researchHeadEmail": "omtcyang@gmail.com"
+      }
+    }
+  }
+}
