@@ -53,7 +53,7 @@
     },
     {
       "type": "video",
-      "url": "research-posts/CityFly/demo.mp4",
+      "url": "research-posts/CityFly/demo-short.mp4",
       "title": "CityFly",
       "caption": "Autonomous UAV delivery with SPS signmark-guided localization, covering long-range district routing and terminal precision approach.",
       "preload": "auto",
