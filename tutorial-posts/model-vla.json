@@ -80,11 +80,6 @@
       "modelUrl": "https://www.pi.website/download/pistar06.pdf"
     },
     {
-      "dateLabel": "2026-04",
-      "modelLabel": "Pi0.7",
-      "modelUrl": "https://www.pi.website/download/pi07.pdf"
-    },
-    {
       "dateLabel": "2026-03",
       "modelLabel": "Psi0",
       "modelUrl": "https://arxiv.org/pdf/2603.12263"
