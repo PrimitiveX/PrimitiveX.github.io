@@ -10,6 +10,11 @@
   "zhSummary": "",
   "roadmap": [
     {
+      "dateLabel": "2026-04",
+      "modelLabel": "Pi0.7",
+      "modelUrl": "https://www.pi.website/download/pi07.pdf"
+    },
+    {
       "dateLabel": "2026-12",
       "modelLabel": "Pi1",
       "modelUrl": "https://www.pi.website/download/pi1.pdf"
