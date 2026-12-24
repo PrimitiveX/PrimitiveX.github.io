@@ -10,6 +10,11 @@
   "zhSummary": "",
   "roadmap": [
     {
+      "dateLabel": "2026-04",
+      "modelLabel": "Pi0.7",
+      "modelUrl": "https://www.pi.website/download/pi07.pdf"
+    },
+    {
       "dateLabel": "2026-12",
       "modelLabel": "Pi1",
       "modelUrl": "https://www.pi.website/download/pi1.pdf"
@@ -51,8 +56,8 @@
     },
     {
       "dateLabel": "2026-07",
-      "modelLabel": "Hy-Embodied-RxBrain-1.0",
-      "modelUrl": "https://github.com/Tencent-Hunyuan/Hy-Embodied-RxBrain-1.0/blob/main/assets/RxBrain_v0.pdf"
+      "modelLabel": "Hy-RxBrain-1.0",
+      "modelUrl": "https://arxiv.org/pdf/2607.14187"
     },
     {
       "dateLabel": "2026-08",

@@ -76,13 +76,8 @@
     },
     {
       "dateLabel": "2025-12",
-      "modelLabel": "Pi0.6",
+      "modelLabel": "Pi*0.6",
       "modelUrl": "https://www.pi.website/download/pistar06.pdf"
-    },
-    {
-      "dateLabel": "2026-04",
-      "modelLabel": "Pi0.7",
-      "modelUrl": "https://www.pi.website/download/pi07.pdf"
     },
     {
       "dateLabel": "2026-03",
