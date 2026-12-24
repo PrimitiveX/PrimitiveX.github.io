@@ -1,0 +1,6 @@
+tmp-test.pdf
+tmp-fn-body.json
+.env
+*.log
+.venv/
+research-posts/CityFly/demo.mp4
