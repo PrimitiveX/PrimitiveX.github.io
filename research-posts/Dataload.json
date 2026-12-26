@@ -1,0 +1,78 @@
+{
+  "slug": "Dataload",
+  "highlighted": false,
+  "title": "Efficiency Analysis of VLA Data Loading Paths",
+  "zhTitle": "VLA 数据加载路径效率分析",
+  "isoDate": "2026-12-24",
+  "dateLabel": "Dec 24, 2026",
+  "zhDateLabel": "2026年12月24日",
+  "paperLabel": "Dataload",
+  "zhPaperLabel": "Dataload",
+  "paperUrl": "/research-posts/Dataload/Dataload.pdf",
+  "summary": "We compare five VLA data-loading paths (PyAV, TorchCodec, NumPy cache, WebP cache, and Lance) and show that direct MP4 retrieval with TorchCodec provides the best practical trade-off for this pi0.5 workload.",
+  "zhSummary": "我们比较了五种 VLA 数据加载路径（PyAV、TorchCodec、NumPy 缓存、WebP 缓存、Lance），结果显示在本次 pi0.5 负载下，基于 TorchCodec 的 MP4 直接读取具有最佳综合实用性。",
+  "content": [
+    {
+      "type": "body",
+      "text": "Training vision-language-action models needs stable data supply from multi-camera RGB, robot states, and action windows. Under global random sampling, compressed video loading can repeatedly trigger seek and reference-frame reconstruction, which may become the bottleneck.",
+      "zhText": "视觉-语言-动作模型训练依赖多相机 RGB、机器人状态与动作窗口的稳定供给。在全局随机采样下，压缩视频读取会频繁触发 seek 与参考帧重建，容易成为瓶颈。"
+    },
+    {
+      "type": "figure",
+      "url": "research-posts/Dataload/01_training_loop.png",
+      "caption": "VLA training loop and data prefetching timeline, separating startup and sustained training updates.",
+      "layout": "single"
+    },
+    {
+      "type": "body",
+      "text": "This study benchmarks five paths on 600 PourWater demonstrations in LeRobot v2.1: direct MP4 via PyAV, direct MP4 via TorchCodec, predecoded NumPy cache, lossless WebP cache, and Lance. All methods are evaluated with fixed sample order in both standalone loading and end-to-end training.",
+      "zhText": "本文在 LeRobot v2.1 的 600 条 PourWater 示教上比较五条路径：PyAV 直接读 MP4、TorchCodec 直接读 MP4、预解码 NumPy 缓存、无损 WebP 缓存以及 Lance。所有方法在固定采样顺序下进行独立加载与端到端训练测试。"
+    },
+    {
+      "type": "figure",
+      "url": "research-posts/Dataload/04_mp4_access.png",
+      "caption": "Direct MP4 frame retrieval with PyAV and TorchCodec.",
+      "layout": "double"
+    },
+    {
+      "type": "figure",
+      "url": "research-posts/Dataload/05_rgb_cache_access.png",
+      "caption": "Offline preparation and online reads for predecoded NumPy and WebP caches.",
+      "layout": "double"
+    },
+    {
+      "type": "figure",
+      "url": "research-posts/Dataload/06_lance_access.png",
+      "caption": "Lance batch planning, merged range reads, decoding, and in-order output.",
+      "layout": "single"
+    },
+    {
+      "type": "body",
+      "text": "In standalone loading, throughput reaches 16.26x (WebP) and 10.50x (Lance) over native LeRobot PyAV, while direct TorchCodec reaches 8.21x. In training, all four alternatives achieve similar speedups of 1.48-1.49x and save about 27 minutes over 500 updates compared with PyAV.",
+      "zhText": "在独立加载测试中，相对原生 LeRobot PyAV，WebP 与 Lance 的吞吐分别达到 16.26 倍和 10.50 倍，TorchCodec 也达到 8.21 倍。在训练中，四种替代方案速度接近，均达到约 1.48-1.49 倍提升，并在 500 次更新中相对 PyAV 节省约 27 分钟。"
+    },
+    {
+      "type": "figure",
+      "url": "research-posts/Dataload/supply_01_throughput_memory.png",
+      "caption": "Standalone loading throughput and peak host memory comparison.",
+      "layout": "double"
+    },
+    {
+      "type": "figure",
+      "url": "research-posts/Dataload/train_01_throughput_wait.png",
+      "caption": "Training throughput and mean host batch-fetch wait over updates 51-500.",
+      "layout": "double"
+    },
+    {
+      "type": "body",
+      "text": "Considering integration cost, storage and offline preparation, the paper concludes that direct MP4 retrieval with TorchCodec is the preferred practical starting point for this pi0.5 setting. If future models consume batches faster and become data-bound, WebP or Lance can provide additional loading capacity.",
+      "zhText": "综合集成成本、存储开销与离线准备成本，论文结论是：在当前 pi0.5 设置下，TorchCodec 的 MP4 直读是最实用的起点。若后续模型消费速度进一步提升并出现数据侧瓶颈，WebP 或 Lance 可提供更高加载能力。"
+    },
+    {
+      "type": "figure",
+      "url": "research-posts/Dataload/train_02_windows_total.png",
+      "caption": "Window-wise training throughput and total runtime for 500 updates.",
+      "layout": "single"
+    }
+  ]
+}
