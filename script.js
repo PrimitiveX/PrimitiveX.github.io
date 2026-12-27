@@ -1367,6 +1367,7 @@ function openMediaLightbox(media) {
   }
 
   const previousOverflow = document.body.style.overflow;
+  const previousScroll = { x: window.scrollX, y: window.scrollY };
   const placeholder = document.createElement("span");
   placeholder.hidden = true;
   media.parentElement.insertBefore(placeholder, media);
@@ -1412,7 +1413,8 @@ function openMediaLightbox(media) {
       media.style.transform = "";
       media.classList.remove("is-dragging");
     }
-    media.focus();
+    media.focus({ preventScroll: true });
+    window.scrollTo({ left: previousScroll.x, top: previousScroll.y, behavior: "auto" });
   };
   const handleKeydown = (event) => {
     if (event.key === "Escape") {
