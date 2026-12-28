@@ -10,6 +10,16 @@
   "zhSummary": "",
   "roadmap": [
     {
+      "dateLabel": "2022-12",
+      "modelLabel": "RT1",
+      "modelUrl": "https://arxiv.org/pdf/2212.06817"
+    },
+    {
+      "dateLabel": "2023-07",
+      "modelLabel": "RT2",
+      "modelUrl": "https://arxiv.org/pdf/2307.15818"
+    },
+    {
       "dateLabel": "2026-08",
       "modelLabel": "SkiId S1 (ICL)",
       "modelUrl": "https://www.skild.ai/blogs/s1"
